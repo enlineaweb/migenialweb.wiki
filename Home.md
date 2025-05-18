@@ -1,1 +1,1 @@
-¡Bienvenido a la wiki de migenialweb!
+# ¡Bienvenido a la wiki de migenialweb!
