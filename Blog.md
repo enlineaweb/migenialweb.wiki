@@ -1,4 +1,4 @@
-# **¡Bienvenido a la wiki de migenialweb!**
+# **Entradas Recientes del Blog**
 
 ***
-
+[Blog Digital Recurso](https://digitalrecurso.com/CODIGO/HTML/blog.php)
